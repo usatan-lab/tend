@@ -6,11 +6,54 @@
   <title>Tend — やさしく続く日記アプリ</title>
   <meta name="description" content="Tendは、キャラクターとの絆を育てながら毎日の記録を続けられる日記アプリです。" />
   <link rel="stylesheet" href="style.css" />
+  <style>
+    /* App icon */
+    .hero .app-icon img {
+      width: 100px;
+      height: 100px;
+      border-radius: 22px;
+      box-shadow: 0 8px 24px rgba(155,142,168,0.3);
+      display: block;
+    }
+    .hero .app-icon {
+      background: none;
+      font-size: unset;
+    }
+
+    /* Screenshots */
+    .screenshots {
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+      padding-bottom: 12px;
+    }
+    .screenshots-inner {
+      display: flex;
+      gap: 16px;
+      width: max-content;
+    }
+    .screenshot-item {
+      text-align: center;
+    }
+    .screenshot-item img {
+      height: 420px;
+      border-radius: 20px;
+      box-shadow: 0 6px 20px rgba(0,0,0,0.12);
+      display: block;
+    }
+    .screenshot-item p {
+      margin-top: 10px;
+      font-size: 13px;
+      color: var(--text-sub);
+    }
+  </style>
 </head>
 <body>
 
 <header>
-  <span class="logo">📔 Tend</span>
+  <a href="index.html" style="text-decoration:none; display:flex; align-items:center; gap:8px;">
+    <img src="images/icon.png" alt="Tend" style="width:28px; height:28px; border-radius:7px;" />
+    <span class="logo" style="font-size:18px;">Tend</span>
+  </a>
   <nav>
     <a href="privacy.html">プライバシーポリシー</a>
     <a href="terms.html">利用規約</a>
@@ -19,7 +62,9 @@
 
 <!-- Hero -->
 <section class="hero">
-  <div class="app-icon">📔</div>
+  <div class="app-icon">
+    <img src="images/icon.png" alt="Tend アイコン" />
+  </div>
   <h1>Tend</h1>
   <p class="tagline">やさしく続く日記アプリ</p>
   <div class="badge">
@@ -32,6 +77,35 @@
     <p style="color: var(--text-sub); font-size: 14px;">App Store にて配信中</p>
   </div>
 </section>
+
+<!-- Screenshots -->
+<div class="section" style="padding-bottom: 16px;">
+  <h2>スクリーンショット</h2>
+  <div class="screenshots">
+    <div class="screenshots-inner">
+      <div class="screenshot-item">
+        <img src="images/01_Onboarding.png" alt="はじめる画面" />
+        <p>はじめる</p>
+      </div>
+      <div class="screenshot-item">
+        <img src="images/02_Timeline.png" alt="タイムライン" />
+        <p>タイムライン</p>
+      </div>
+      <div class="screenshot-item">
+        <img src="images/03_Calendar.png" alt="カレンダー" />
+        <p>カレンダー</p>
+      </div>
+      <div class="screenshot-item">
+        <img src="images/04_Report.png" alt="レポート" />
+        <p>レポート</p>
+      </div>
+      <div class="screenshot-item">
+        <img src="images/05_Character.png" alt="キャラクター" />
+        <p>キャラクター</p>
+      </div>
+    </div>
+  </div>
+</div>
 
 <!-- About -->
 <div class="section">
@@ -97,8 +171,10 @@
 <div class="section" style="padding-top: 0;">
   <h2>お問い合わせ</h2>
   <div class="contact-box">
-    <p>ご意見・ご要望・不具合のご報告はメールにてお気軽にどうぞ。</p>
-    <a href="mailto:usatanlab@gmail.com" class="email-link">✉️ メールで問い合わせる</a>
+    <p>ご意見・ご要望・不具合のご報告はこちらからお気軽にどうぞ。</p>
+    <a href="https://boulder-foam-978.notion.site/36bd27e5d17b8083a57fe9b7148ac245?pvs=105" target="_blank" rel="noopener" class="email-link">
+      📩 お問い合わせフォーム
+    </a>
   </div>
 </div>
 
